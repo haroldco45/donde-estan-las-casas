@@ -1,6 +1,6 @@
 {
   "meta": {
-    "actualizado": "2026-12-12T08:54:14.401Z",
+    "actualizado": "2026-12-13T00:46:04.158Z",
     "estado": {
       "es": "En investigación",
       "en": "Under investigation"
@@ -241,6 +241,13 @@
       "imagen": null
     },
     {
+      "titulo": "MinVivienda ofrece disculpas por viaje a Santa Marta, pero insiste en que hace parte de su “naturaleza como padre”",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1deac9987d4079b973552eec10efa3&url=https%3a%2f%2fwww.elcolombiano.com%2fcolombia%2fministro-vivienda-beltran-disculpas-viaje-santa-marta-terremoto-EC40067322&c=4793132207582763339&mkt=es-xl",
+      "fuente": "El Colombiano",
+      "fecha": "2026-08-19T03:50:00.000Z",
+      "imagen": null
+    },
+    {
       "titulo": "MinVivienda se disculp&#243; por im&#225;genes de su paseo tras emergencia por terremoto: no los he abandonado",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afabab7af634c679b0dd1d00c8a2f52&url=https%3a%2f%2fcaracol.com.co%2f2026%2f08%2f19%2fminvivienda-se-disculpo-por-imagenes-de-su-viaje-tras-emergencia-por-terremoto-no-los-he-abandonado%2f&c=16983751294974215715&mkt=es-xl",
       "fuente": "Caracol Radio",
@@ -347,100 +354,100 @@
   ],
   "videos": [
     {
-      "id": "pE5wMLjBYPc",
-      "titulo": "Ministro de Vivienda Jaime Andrés Beltrán y su discurso en el Congreso ofreció agua para Santa Marta"
+      "id": "jO8htyGslEw",
+      "titulo": "“Nos dejaron la olla pelada”. El ministro de Vivienda, Jaime Andrés Beltrán"
     },
     {
-      "id": "Clcph172Brg",
-      "titulo": "‘Plan Milagro’ de reconstrucción estará a cargo del ministro de Vivienda, Jaime Andrés Beltrán."
+      "id": "dPu-BkoIpFE",
+      "titulo": "Jennifer Pedraza exige la renuncia del ministro de Vivienda, Jaime Andrés Beltrán"
     },
     {
-      "id": "5vp4BVtl6oU",
-      "titulo": "El ministro de Vivienda Jaime Andrés Beltrán se disculpó tras su viaje a Santa Marta"
+      "id": "8sfRTK8YmkQ",
+      "titulo": "Minvivienda, Jaime Beltrán, se defendió en debate de moción de censura"
     },
     {
-      "id": "RO2iPyRPdz4",
-      "titulo": "Feijóo quiere quitar el Ministerio de Vivienda… y dice que la vivienda sube de piso."
+      "id": "G3yEf7wjRpc",
+      "titulo": "#Alerta | ¿Y para cuándo Rabat?: Kast remueve a Iván Poduje del Ministerio de Vivienda"
     },
     {
-      "id": "sUAPY9J7v9k",
-      "titulo": "Espinoza cuestiona salida de Iván Poduje del Ministerio de Vivienda y apunta contra el Gobierno"
-    },
-    {
-      "id": "ZUfnfA7k_Io",
-      "titulo": "2.000 HOGARES EN CAQUETÁ YA CUENTAN CON RECONECCIÓN DE AGUA POTABLE"
-    },
-    {
-      "id": "ET-0N3CK7cI",
-      "titulo": "Caquetá Noticias 170 Viviendas Entregadas en San José del Fragua"
-    },
-    {
-      "id": "7VRcnq8S_lI",
-      "titulo": "En Caquetá $3.200 millones fueron comprometidos para 36 viviendas"
-    },
-    {
-      "id": "WQ1CrduGasw",
-      "titulo": "El ministro de Vivienda, Jaime Andrés Beltrán, respondió a los cuestionamientos."
-    },
-    {
-      "id": "s-Ztu23xDV8",
-      "titulo": "Ministro de Vivienda, Ciudad y Territorio, Jaime Andrés Beltrán"
-    },
-    {
-      "id": "qS21fGJeWmg",
-      "titulo": "Nos dejaron la olla pelada: ministro de Vivienda, Jaime Andrés Beltrán"
-    },
-    {
-      "id": "SGZrvrR-GhY",
-      "titulo": "Intervención del ministro Jaime Andrés Beltrán ante la Comisión Séptima del Senado"
-    },
-    {
-      "id": "kNONB--9vHA",
-      "titulo": "DATOS CURIOSOS DE JAIME ANDRES BELTRAN"
-    },
-    {
-      "id": "qA1YWp6oTTQ",
-      "titulo": "Ningún programa del Ministerio de Vivienda, Ciudad y Territorio necesita tramitadores"
-    },
-    {
-      "id": "CrFP6rRiOoU",
-      "titulo": "Conoce los 8 programas del Minvivienda anunciados por el ministro"
-    },
-    {
-      "id": "X6F5vJDpqDI",
-      "titulo": "En Cali se construirán 40 mil casas: Ministerio de Vivienda"
-    },
-    {
-      "id": "Ls8-2jz1UPs",
-      "titulo": "Ministerio de Vivienda entregó 12 viviendas adecuadas a familias de Nahuizalco, Sonsonate"
-    },
-    {
-      "id": "k1mKd2jd06U",
-      "titulo": "Ministerio de Vivienda al Borde del Colapso"
-    },
-    {
-      "id": "ZXwRASQbZCg",
-      "titulo": "Ministerio de Vivienda entregó viviendas a 36 familias"
-    },
-    {
-      "id": "RpMjPHoo4mY",
-      "titulo": "Ministro Jaime Andrés Beltrán plantea fortalecer los subsidios para vivienda en Villavicencio"
-    },
-    {
-      "id": "UlGoZrltVH8",
-      "titulo": "#MinviviendaAUnClic | El país se construye desde los territorios."
-    },
-    {
-      "id": "IYw9WftQSwk",
-      "titulo": "El Gobierno entregó 36 viviendas en el barrio Francisco I"
+      "id": "F_90kWfO7Aw",
+      "titulo": "¿QUÉ ES LO QUE ESCONDE EL MINISTRO DE VIVIENDA Jaime Andrés Beltrán? Le pregunté en el Senado."
     },
     {
       "id": "Z4_nEUy6Vqg",
       "titulo": "El ministro de Vivienda, Jaime Andrés Beltrán, señala que merece descansar con su familia"
     },
     {
-      "id": "F_90kWfO7Aw",
-      "titulo": "¿QUÉ ES LO QUE ESCONDE EL MINISTRO DE VIVIENDA Jaime Andrés Beltrán? Le pregunté en el Senado."
+      "id": "IYw9WftQSwk",
+      "titulo": "El Gobierno entregó 36 viviendas en el barrio Francisco I"
+    },
+    {
+      "id": "UlGoZrltVH8",
+      "titulo": "#MinviviendaAUnClic | El país se construye desde los territorios."
+    },
+    {
+      "id": "RpMjPHoo4mY",
+      "titulo": "Ministro Jaime Andrés Beltrán plantea fortalecer los subsidios para vivienda en Villavicencio"
+    },
+    {
+      "id": "ZXwRASQbZCg",
+      "titulo": "Ministerio de Vivienda entregó viviendas a 36 familias"
+    },
+    {
+      "id": "k1mKd2jd06U",
+      "titulo": "Ministerio de Vivienda al Borde del Colapso"
+    },
+    {
+      "id": "Ls8-2jz1UPs",
+      "titulo": "Ministerio de Vivienda entregó 12 viviendas adecuadas a familias de Nahuizalco, Sonsonate"
+    },
+    {
+      "id": "X6F5vJDpqDI",
+      "titulo": "En Cali se construirán 40 mil casas: Ministerio de Vivienda"
+    },
+    {
+      "id": "CrFP6rRiOoU",
+      "titulo": "Conoce los 8 programas del Minvivienda anunciados por el ministro"
+    },
+    {
+      "id": "qA1YWp6oTTQ",
+      "titulo": "Ningún programa del Ministerio de Vivienda, Ciudad y Territorio necesita tramitadores"
+    },
+    {
+      "id": "kNONB--9vHA",
+      "titulo": "DATOS CURIOSOS DE JAIME ANDRES BELTRAN"
+    },
+    {
+      "id": "SGZrvrR-GhY",
+      "titulo": "Intervención del ministro Jaime Andrés Beltrán ante la Comisión Séptima del Senado"
+    },
+    {
+      "id": "qS21fGJeWmg",
+      "titulo": "Nos dejaron la olla pelada: ministro de Vivienda, Jaime Andrés Beltrán"
+    },
+    {
+      "id": "s-Ztu23xDV8",
+      "titulo": "Ministro de Vivienda, Ciudad y Territorio, Jaime Andrés Beltrán"
+    },
+    {
+      "id": "WQ1CrduGasw",
+      "titulo": "El ministro de Vivienda, Jaime Andrés Beltrán, respondió a los cuestionamientos."
+    },
+    {
+      "id": "7VRcnq8S_lI",
+      "titulo": "En Caquetá $3.200 millones fueron comprometidos para 36 viviendas"
+    },
+    {
+      "id": "ET-0N3CK7cI",
+      "titulo": "Caquetá Noticias 170 Viviendas Entregadas en San José del Fragua"
+    },
+    {
+      "id": "ZUfnfA7k_Io",
+      "titulo": "2.000 HOGARES EN CAQUETÁ YA CUENTAN CON RECONECCIÓN DE AGUA POTABLE"
+    },
+    {
+      "id": "sUAPY9J7v9k",
+      "titulo": "Espinoza cuestiona salida de Iván Poduje del Ministerio de Vivienda y apunta contra el Gobierno"
     }
   ]
 }
