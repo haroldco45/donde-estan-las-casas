@@ -1,6 +1,6 @@
 {
   "meta": {
-    "actualizado": "2026-12-22T00:54:22.286Z",
+    "actualizado": "2026-12-22T07:12:12.869Z",
     "estado": {
       "es": "En investigación",
       "en": "Under investigation"
@@ -13,6 +13,13 @@
       "fuente": "ifmnoticias",
       "fecha": "2026-12-21T11:25:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.rDZ1_gkw14ZcZ4-0CA594Q&pid=News&w=640&h=360&c=7"
+    },
+    {
+      "titulo": "Minvivienda pone la primera piedra de macroproyecto de vivienda de inter&#233;s social para la reconstrucci&#243;n de Pereira",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a22ca0a56441f927d4665f81eea56&url=https%3a%2f%2fwww.minvivienda.gov.co%2fsala-de-prensa%2fminvivienda-pone-la-primera-piedra-de-macroproyecto-de-vivienda-de-interes-social-para-la-reconstruccion-de-pereira&c=7558234598554291002&mkt=es-xl",
+      "fuente": "Minvivienda",
+      "fecha": "2026-12-19T12:49:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.pbSWvNEz9msWTX02_Kbjnw&pid=News&w=640&h=360&c=7"
     },
     {
       "titulo": "MinVivienda abre nueva convocatoria para viviendas de damnificados por terremoto",
@@ -395,100 +402,100 @@
   ],
   "videos": [
     {
-      "id": "5vp4BVtl6oU",
-      "titulo": "El ministro de Vivienda Jaime Andrés Beltrán se disculpó tras su viaje a Santa Marta"
+      "id": "CxVlX5BErlg",
+      "titulo": "Protagonistas de la Patria Milagro: Jaime Andrés Beltrán, Ministro de Vivienda, Ciudad y Territorio"
     },
     {
-      "id": "Z4_nEUy6Vqg",
-      "titulo": "El ministro de Vivienda, Jaime Andrés Beltrán, señala que merece descansar con su familia"
+      "id": "hXCn7irv_PU",
+      "titulo": "Vocería Ministro de Vivienda, Ciudad y Territorio, Jaime Andrés Beltrán"
     },
     {
-      "id": "dPu-BkoIpFE",
-      "titulo": "Jennifer Pedraza exige la renuncia del ministro de Vivienda, Jaime Andrés Beltrán"
+      "id": "So7fLSqkdU0",
+      "titulo": "Congreso niega moción de censura contra ministro de Vivienda, Jaime Beltrán."
     },
     {
-      "id": "I1rj27SMd4Y",
-      "titulo": "MinVivienda Jaime Andrés Beltrán, aseguró que no es cierto que haya abandonado sus responsabilidades"
+      "id": "MM5YMhWQ70k",
+      "titulo": "¿Por qué la Procuraduría no investigará al ministro de Vivienda Jaime Andrés Beltrán?"
     },
     {
-      "id": "cWJZ6wbFDSM",
-      "titulo": "Gobernación de Caquetá asume compromisos de infraestructura, con habitantes de Bellavista II etapa"
+      "id": "UlGoZrltVH8",
+      "titulo": "#MinviviendaAUnClic | El país se construye desde los territorios."
     },
     {
-      "id": "ip6PsDKLzS4",
-      "titulo": "Gobernación del Caquetá entrega dotación a Centros Vida y de Bienestar de Florencia"
+      "id": "k1mKd2jd06U",
+      "titulo": "Ministerio de Vivienda al Borde del Colapso"
     },
     {
-      "id": "Clcph172Brg",
-      "titulo": "‘Plan Milagro’ de reconstrucción estará a cargo del ministro de Vivienda, Jaime Andrés Beltrán."
-    },
-    {
-      "id": "F_90kWfO7Aw",
-      "titulo": "¿QUÉ ES LO QUE ESCONDE EL MINISTRO DE VIVIENDA Jaime Andrés Beltrán? Le pregunté en el Senado."
-    },
-    {
-      "id": "xC4ebx1dbyw",
-      "titulo": "Entrevista con Jaime Beltrán, Ministro de Vivienda, desde el Congreso Nacional de la Infraestructura"
-    },
-    {
-      "id": "ZUfnfA7k_Io",
-      "titulo": "2.000 HOGARES EN CAQUETÁ YA CUENTAN CON RECONECCIÓN DE AGUA POTABLE"
-    },
-    {
-      "id": "ET-0N3CK7cI",
-      "titulo": "Caquetá Noticias 170 Viviendas Entregadas en San José del Fragua"
-    },
-    {
-      "id": "7VRcnq8S_lI",
-      "titulo": "En Caquetá $3.200 millones fueron comprometidos para 36 viviendas"
-    },
-    {
-      "id": "WQ1CrduGasw",
-      "titulo": "El ministro de Vivienda, Jaime Andrés Beltrán, respondió a los cuestionamientos."
-    },
-    {
-      "id": "s-Ztu23xDV8",
-      "titulo": "Ministro de Vivienda, Ciudad y Territorio, Jaime Andrés Beltrán"
-    },
-    {
-      "id": "qS21fGJeWmg",
-      "titulo": "Nos dejaron la olla pelada: ministro de Vivienda, Jaime Andrés Beltrán"
-    },
-    {
-      "id": "SGZrvrR-GhY",
-      "titulo": "Intervención del ministro Jaime Andrés Beltrán ante la Comisión Séptima del Senado"
-    },
-    {
-      "id": "kNONB--9vHA",
-      "titulo": "DATOS CURIOSOS DE JAIME ANDRES BELTRAN"
-    },
-    {
-      "id": "qA1YWp6oTTQ",
-      "titulo": "Ningún programa del Ministerio de Vivienda, Ciudad y Territorio necesita tramitadores"
-    },
-    {
-      "id": "CrFP6rRiOoU",
-      "titulo": "Conoce los 8 programas del Minvivienda anunciados por el ministro"
-    },
-    {
-      "id": "X6F5vJDpqDI",
-      "titulo": "En Cali se construirán 40 mil casas: Ministerio de Vivienda"
-    },
-    {
-      "id": "Ls8-2jz1UPs",
-      "titulo": "Ministerio de Vivienda entregó 12 viviendas adecuadas a familias de Nahuizalco, Sonsonate"
-    },
-    {
-      "id": "RpMjPHoo4mY",
-      "titulo": "Ministro Jaime Andrés Beltrán plantea fortalecer los subsidios para vivienda en Villavicencio"
+      "id": "n0uQ1oeo1jI",
+      "titulo": "GOBERNADOR PIDIÓ AL PRESIDENTE RECOBRAR ORDEN PÚBLICO EN CAQUETÁ"
     },
     {
       "id": "W5eJrGVgebk",
       "titulo": "Gobernación del Caquetá lleva oferta institucional al barrio Ciudadela Siglo XXI"
     },
     {
-      "id": "n0uQ1oeo1jI",
-      "titulo": "GOBERNADOR PIDIÓ AL PRESIDENTE RECOBRAR ORDEN PÚBLICO EN CAQUETÁ"
+      "id": "RpMjPHoo4mY",
+      "titulo": "Ministro Jaime Andrés Beltrán plantea fortalecer los subsidios para vivienda en Villavicencio"
+    },
+    {
+      "id": "Ls8-2jz1UPs",
+      "titulo": "Ministerio de Vivienda entregó 12 viviendas adecuadas a familias de Nahuizalco, Sonsonate"
+    },
+    {
+      "id": "X6F5vJDpqDI",
+      "titulo": "En Cali se construirán 40 mil casas: Ministerio de Vivienda"
+    },
+    {
+      "id": "CrFP6rRiOoU",
+      "titulo": "Conoce los 8 programas del Minvivienda anunciados por el ministro"
+    },
+    {
+      "id": "qA1YWp6oTTQ",
+      "titulo": "Ningún programa del Ministerio de Vivienda, Ciudad y Territorio necesita tramitadores"
+    },
+    {
+      "id": "kNONB--9vHA",
+      "titulo": "DATOS CURIOSOS DE JAIME ANDRES BELTRAN"
+    },
+    {
+      "id": "SGZrvrR-GhY",
+      "titulo": "Intervención del ministro Jaime Andrés Beltrán ante la Comisión Séptima del Senado"
+    },
+    {
+      "id": "qS21fGJeWmg",
+      "titulo": "Nos dejaron la olla pelada: ministro de Vivienda, Jaime Andrés Beltrán"
+    },
+    {
+      "id": "s-Ztu23xDV8",
+      "titulo": "Ministro de Vivienda, Ciudad y Territorio, Jaime Andrés Beltrán"
+    },
+    {
+      "id": "WQ1CrduGasw",
+      "titulo": "El ministro de Vivienda, Jaime Andrés Beltrán, respondió a los cuestionamientos."
+    },
+    {
+      "id": "7VRcnq8S_lI",
+      "titulo": "En Caquetá $3.200 millones fueron comprometidos para 36 viviendas"
+    },
+    {
+      "id": "ET-0N3CK7cI",
+      "titulo": "Caquetá Noticias 170 Viviendas Entregadas en San José del Fragua"
+    },
+    {
+      "id": "ZUfnfA7k_Io",
+      "titulo": "2.000 HOGARES EN CAQUETÁ YA CUENTAN CON RECONECCIÓN DE AGUA POTABLE"
+    },
+    {
+      "id": "xC4ebx1dbyw",
+      "titulo": "Entrevista con Jaime Beltrán, Ministro de Vivienda, desde el Congreso Nacional de la Infraestructura"
+    },
+    {
+      "id": "F_90kWfO7Aw",
+      "titulo": "¿QUÉ ES LO QUE ESCONDE EL MINISTRO DE VIVIENDA Jaime Andrés Beltrán? Le pregunté en el Senado."
+    },
+    {
+      "id": "Clcph172Brg",
+      "titulo": "‘Plan Milagro’ de reconstrucción estará a cargo del ministro de Vivienda, Jaime Andrés Beltrán."
     }
   ]
 }
